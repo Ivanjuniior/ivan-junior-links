@@ -1,21 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://ivanjr.eti.br/</loc></url>
-<url><loc>https://ivanjr.eti.br/projetos.html</loc></url>
-<url><loc>https://ivanjr.eti.br/laboratorio.html</loc></url>
-<url><loc>https://ivanjr.eti.br/trajetoria.html</loc></url>
-<url><loc>https://ivanjr.eti.br/curriculo.html</loc></url>
-<url><loc>https://ivanjr.eti.br/contato.html</loc></url>
-<url><loc>https://ivanjr.eti.br/projetos/seguidor-de-linha.html</loc></url>
-<url><loc>https://ivanjr.eti.br/projetos/apriltag.html</loc></url>
-<url><loc>https://ivanjr.eti.br/projetos/dashboard-climatico.html</loc></url>
-<url><loc>https://ivanjr.eti.br/projetos/irrigacao-iot.html</loc></url>
-<url><loc>https://ivanjr.eti.br/projetos/infraestrutura.html</loc></url>
-<url><loc>https://ivanjr.eti.br/projetos/modelagem-3d.html</loc></url>
-<url><loc>https://ivanjr.eti.br/laboratorio/apriltag-esp32cam.html</loc></url>
-<url><loc>https://ivanjr.eti.br/laboratorio/dashboard-dht11.html</loc></url>
-<url><loc>https://ivanjr.eti.br/laboratorio/seguidor-de-linha.html</loc></url>
-<url><loc>https://ivanjr.eti.br/laboratorio/linux-docker.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/404.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/certificacoes.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/conquistas.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/contato.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/curriculo.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/en/404.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/en/certificacoes.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/en/conquistas.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/en/contato.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/en/curriculo.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/en/galeria.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/en/github.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/en/</loc></url>
+  <url><loc>https://ivanjr.eti.br/en/laboratorio.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/en/laboratorio/apriltag-esp32cam.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/en/laboratorio/dashboard-dht11.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/en/laboratorio/linux-docker.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/en/laboratorio/seguidor-de-linha.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/en/pesquisa.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/en/projetos.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/en/projetos/apriltag.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/en/projetos/dashboard-climatico.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/en/projetos/infraestrutura.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/en/projetos/irrigacao-iot.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/en/projetos/modelagem-3d.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/en/projetos/percepta.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/en/projetos/seguidor-de-linha.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/en/publicacoes.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/en/trajetoria.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/galeria.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/github.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/</loc></url>
+  <url><loc>https://ivanjr.eti.br/laboratorio.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/laboratorio/apriltag-esp32cam.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/laboratorio/dashboard-dht11.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/laboratorio/linux-docker.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/laboratorio/seguidor-de-linha.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/pesquisa.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/projetos.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/projetos/apriltag.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/projetos/dashboard-climatico.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/projetos/infraestrutura.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/projetos/irrigacao-iot.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/projetos/modelagem-3d.html</loc></url>
   <url><loc>https://ivanjr.eti.br/projetos/percepta.html</loc></url>
-<url><loc>https://ivanjr.eti.br/certificacoes.html</loc></url><url><loc>https://ivanjr.eti.br/galeria.html</loc></url><url><loc>https://ivanjr.eti.br/github.html</loc></url><url><loc>https://ivanjr.eti.br/en/</loc></url><url><loc>https://ivanjr.eti.br/publicacoes.html</loc></url><url><loc>https://ivanjr.eti.br/pesquisa.html</loc></url><url><loc>https://ivanjr.eti.br/conquistas.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/projetos/seguidor-de-linha.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/publicacoes.html</loc></url>
+  <url><loc>https://ivanjr.eti.br/trajetoria.html</loc></url>
 </urlset>

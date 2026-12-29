@@ -37,3 +37,14 @@ Currículo Lattes: http://lattes.cnpq.br/8185628072909364. As imagens institucio
 ## Tecnologias
 
 HTML, CSS e JavaScript puros, sem dependências de build.
+
+## Gerador do site (pt-BR e en)
+
+O conteúdo fica em `tools/site_data.py` (fonte única: perfil, experiência, formação, certificações, pesquisa, artigos, projetos, conquistas). Os templates ficam em `tools/build_site.py`. Para regenerar:
+
+```
+python3 tools/build_site.py
+```
+
+Textos sem tradução para inglês usam o português e exibem um aviso na página em inglês. Para traduzir uma parte, preencha o campo `en` do texto correspondente em `site_data.py`.
+
